@@ -1,5 +1,4 @@
-[README.md](https://github.com/user-attachments/files/32716228/README.md)
-# 链表思想 · 多级菜单（STM32 + OLED 模板）
+链表思想 · 多级菜单（STM32 + OLED 模板）
 
 一个基于 **链表思想** 实现的 STM32 多级菜单模板。菜单之间的父子关系完全靠 **指针地址** 串起来，而不是用 `switch/case` 状态机。
 
